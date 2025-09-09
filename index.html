@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/cssFiles/sneaky.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Sneaky - Home Page</title>
+</head>
+<body>
+    <header>
+        <div id="left_nav">
+            <a href="./index.html"><div>Home</div></a>
+            <a href="./products.html"><div>Products</div></a>
+        </div>
+        <div class="logo" id="logo">
+            <img src="./assets/images/Sneak.png" alt="">
+        </div>
+        <div id="right_nav">
+            <div class="search_div" id="search_div">
+                <i class="fa fa-search" aria-hidden="true" id="search"></i>
+                <input type="text" id="search_field">
+            </div>
+            <section id="shopping_cart_div">
+                <i class="fa fa-shopping-cart" aria-hidden="true" id="open_shopping_dialog"></i>
+                <dialog id="shopping_dialog">
+                    <div id="top_message">
+                        <button id="close_shopping_dialog"><i class="fa fa-times" aria-hidden="true"></i></button>
+                        <p><i class="fa fa-check-square-o" aria-hidden="true"></i> Added to Cart</p>
+                    </div>
+                    
+                    <hr id="line1">
+                    <div id="products_to_purchase">
+                        <!-- No Item on Cart -->
+                    </div>
+                    
+                    <div class="cart_total">
+
+                    </div>
+                    <div class="cart_footer_btn">
+                        <button id="check_out">Checkout</button>
+                        <button id="clear_all">Clear All</button>
+                    </div>
+                    <hr id="line1">
+                </dialog>
+            </section>
+        </div>
+    </header>
+    <main>
+        <section class="hero_banner">
+            <div class="hero_text">
+                <p class="head">Your Ultimate Online Store for All Your Needs</p>
+                <p class="sub">Free Shipping on <span style="color: red">$99+</span> Orders!</p>
+            </div>
+            <div class="slider" id="slider">
+                <div class="slides" id="slides">
+                    <div class="slide" id="slide1"><img src="./assets/images/women_in_store.jpg" alt=""></div>
+                    <div class="slide" id="slide2"><img src="./assets/images/blue_shoe.jpg" alt=""></div>
+                    <div class="slide" id="slide3"><img src="./assets/images/cloth_hanger.jpg" alt=""></div>
+                    <div class="slide" id="slide3"><img src="./assets/images/watch_car.png" alt=""></div>
+                    <div class="slide" id="slide3"><img src="./assets/images/leather_shoes_2.jpg" alt=""></div>
+                    <div class="slide" id="slide3"><img src="./assets/images/leather_shoe.jpg" alt=""></div>
+                </div>
+                <button class="nav prev" id="prevBtn">&#9664;</button>
+                <button class="nav next" id="nextBtn">&#9654;</button>
+            </div>
+        </section>
+        <section class="products_listing_container" id="products_listing_container">
+            <div class="listing_header">
+                <p class="head">What's Trendy Now</p>
+                <p>Discover the trending products on Sneaky</p>
+            </div>
+            <div class="product_lists" id="product_lists">
+                
+            </div>
+            <div>
+                <a href="./products.html"><button id="shopAll">Shop All</button></a>
+            </div>
+        </section>
+
+    </main>
+    <section id="new_arrivals" class="new_arrivals">
+        <div id="arrivals" class="arrivals">
+            <p class="arrivals_head">Be the First to Know Our <span style="color: red;">New Arrivals</span></p>
+            <p class="arrivals_head_sub">Join our email list and be the first to know about new limited edition products, material innovations, and lots of other fun updates.</p>
+            <div class="arrivals_form">
+                <input type="email" id="email" placeholder="Enter your email address">
+                <button id="sign_up">Sign Up</button>
+            </div>
+            <p>Note: You can opt-out at any time. See our Privacy Policy and Terms.</p>
+        </div>
+    </section>
+    <footer>
+        <section class="left_sec">
+            <ul class="footer_help">
+                <h3>Help</h3>
+                <li>Contact us</li>
+                <li>Track Your Order</li>
+                <li>FAQ</li>
+                <li>Contact US</li>
+            </ul>
+            <ul class="footer_category">
+                <h3>Category</h3>
+                <li>Men</li>
+                <li>Women</li>
+                <li>Children</li>
+                <li>Shoes</li>
+                <li>Accesories</li>
+            </ul>
+            <ul class="footer_about_us">
+                <h3>About Us</h3>
+                <li>Our Purpose</li>
+                <li>Careers</li>
+                <li>Company's Leadership</li>
+            </ul>
+        </section>
+        <section class="right_sec">
+            <div class="s_in_s">Sneak Into Sneaky!</div>
+            <div id="footer_logo" class="footer_logo"><img src="./assets/images/sneakie.png" alt=""></div>
+            <p class="logo_sub">Independent since 1906, we empower people through sport and craftsmanship to create positive change in communities around the world.</p>
+            <div class="footer_socials">
+                <i class="fa fa-facebook" aria-hidden="true"></i>
+                <i class="fa fa-twitter" aria-hidden="true"></i>
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+                <i class="fa fa-youtube-play" aria-hidden="true"></i>
+                <i class="fa fa-pinterest-p" aria-hidden="true"></i>
+            </div>
+        </section>
+    </footer>
+    <script src="./assets/jsFiles/sneaky.js"></script>
+    <script src="./assets/jsFiles/productDetail.js"></script>
+    <script src="./assets/jsFiles/global.js"></script>
+</body>
+</html>
